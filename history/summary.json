@@ -10,10 +10,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.24%",
-    "time": 228,
-    "timeDay": 125,
-    "timeWeek": 109,
-    "timeMonth": 108,
+    "time": 227,
+    "timeDay": 79,
+    "timeWeek": 106,
+    "timeMonth": 107,
     "timeYear": 162,
     "dailyMinutesDown": {
       "2026-04-08": 64,
@@ -35,18 +35,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.99.co.ico",
     "slug": "99-co-indonesia",
     "status": "down",
-    "uptime": "37.00%",
+    "uptime": "36.98%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "1.38%",
+    "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 84,
-    "timeDay": 33,
-    "timeWeek": 35,
+    "timeDay": 29,
+    "timeWeek": 34,
     "timeMonth": 33,
-    "timeYear": 57,
+    "timeYear": 56,
     "dailyMinutesDown": {
-      "2026-12-30": 244,
+      "2026-12-31": 256,
+      "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -409,8 +410,7 @@
       "2026-01-04": 1440,
       "2026-01-03": 1440,
       "2026-01-02": 1440,
-      "2026-01-01": 1440,
-      "2025-12-31": 1440
+      "2026-01-01": 1440
     }
   }
 ]
